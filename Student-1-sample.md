@@ -1,0 +1,4 @@
+Something about me:
+
+* I don't like talking about myself
+* I don't like writing about myself
