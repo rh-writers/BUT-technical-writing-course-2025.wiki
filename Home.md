@@ -1,0 +1,6 @@
+Welcome to the wiki for the BUT *Fundamentals of technical writing* course! For more information about the course, see the README.
+
+This is a list of the students in the course:
+
+* ...
+* Holy mackerel Batman! This list is empty!
