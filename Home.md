@@ -6,4 +6,5 @@ This is a list of the students in the course:
 
 * ...
 * [Student 1](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-1-sample)
+* test link
 
