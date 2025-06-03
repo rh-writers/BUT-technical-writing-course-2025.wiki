@@ -19,3 +19,4 @@ This is a list of the students in the course:
 * [Roman Knížek](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Roman-Kn%C3%AD%C5%BEek)
 * [Marian Stuchlík](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Bangura-Abdulfattah)
 * [?????](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/%3F%3F%3F%3F%3F/_edit)
+* [Student 67](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/David-Krappenschitz/)
