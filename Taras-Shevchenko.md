@@ -20,5 +20,5 @@
 * Imperialism
 
 ***
-## End of life (47)
+## End of life (1814-1861)
 * death due to health complications after being exiled for a long period of time.
