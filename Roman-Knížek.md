@@ -1,0 +1,14 @@
+# Early life
+ Born in **Brno**, sometime in the last millennium, quickly left to life in **Prague**.
+
+# Bad life choices
+Around the year 2020 applied to study at **BUT**.
+
+# Depression
+_Came_
+
+# Death
+Yet to see. Hopefully quick and painless.
+
+
+
