@@ -11,6 +11,7 @@ This is a list of the students in the course:
 * [Jan Milar](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Lightning-McQueen)
 * [Beáta Muchová](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Bean)
 * [Matěj Praus](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Abůt-Májself)
+* [Pavel Ondráček](https://github.com/rh-writers/BUT-technical-writing-course-2025.wiki.git)
 * [Example student 1](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-1-example)
 * [Example student 2](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-2-example)
 * [Student 66](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-66)
