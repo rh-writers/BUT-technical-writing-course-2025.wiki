@@ -27,3 +27,4 @@ This is a list of the students in the course:
 * [Taras Shevchenko](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Taras-Shevchenko)
 * [Karel Ibišek](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Karel-Ibi%C5%A1ek)
 * [Corben Dallas](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Corben-Dallas)
+* [Matyáš Trlica](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-15-example)
