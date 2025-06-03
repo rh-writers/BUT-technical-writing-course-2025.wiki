@@ -8,4 +8,6 @@
 
 _"Yolo"_ - někdo to řekl na 100%
 
+### My steam profile
+https://steamcommunity.com/id/PvlExe
 **:-)**
