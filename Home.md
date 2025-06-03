@@ -7,6 +7,7 @@ This is a list of the students in the course:
 * [Karel Pavloň](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/%23Karel-Pavlo%C5%88)
 * [Braňo Šmatlánek](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/BigBoyBranko)
 * [Bibi Ševčíková](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/bib)
+* [Jan Milar](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Lightning-McQueen)
 * [Example student 1](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-1-example)
 * [Example student 2](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-2-example)
 
