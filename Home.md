@@ -12,7 +12,7 @@ This is a list of the students in the course:
 * [Beáta Muchová](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Bean)
 * [Matěj Praus](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Abůt-Májself)
 * [Pavel Ondráček](https://github.com/rh-writers/BUT-technical-writing-course-2025.wiki.git)
-* [Example student 1](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-1-example)
+* [Josef Slavík](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Josef-Slav%C3%ADk)
 * [Example student 2](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-2-example)
 * [Student 66](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-66)
 
