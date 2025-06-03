@@ -23,4 +23,5 @@ This is a list of the students in the course:
 * [?????](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/%3F%3F%3F%3F%3F/_edit)
 * [Student 67](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/David-Krappenschitz/)
 * [John Doe](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/John-Doe)
-* [Ben Dover](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/About-me)
+* [Ben Dover] (https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/About-me)
+* [Matyáš Trlica]([Matyáš Trlica](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-15-example))
