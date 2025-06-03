@@ -17,3 +17,4 @@ This is a list of the students in the course:
 * [Student 66](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-66)
 * (https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-15-example)
 * [Marian Stuchlík](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Bangura-Abdulfattah)
+* [Lukáš Komorník](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Carlos-Whitenos)
