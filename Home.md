@@ -25,3 +25,4 @@ This is a list of the students in the course:
 * [John Doe](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/John-Doe)
 * [Ben Dover] (https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/About-me)
 *[Karel Ibišek](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Karel-Ibi%C5%A1ek)
+* [Corben Dallas] (https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Corben-Dallas)
