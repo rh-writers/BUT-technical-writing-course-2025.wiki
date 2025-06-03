@@ -2,7 +2,7 @@
  Born in **Brno**, sometime in the last millennium, quickly left to life in **Prague**.
 
 # Bad life choices
-Around the year 2020 applied to study at **BUT**.
+Around the year 2020 applied to study at **BUT** and returned to Brno. :(
 
 # Depression
 _Came_
