@@ -17,5 +17,4 @@ This is a list of the students in the course:
 * [Student 66](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-66)
 
 * [Taras Shevchenko](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Taras-Shevchenko)
-* [Petr Novotný] https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/subject00
 
