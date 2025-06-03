@@ -1,5 +1,7 @@
 ***
 #  Taras Shevchenko
+![image](https://github.com/user-attachments/assets/ef2127ba-990e-4840-9d70-37f53c9f6969)
+
 ## Life:
 * poetic
 * patriotic
