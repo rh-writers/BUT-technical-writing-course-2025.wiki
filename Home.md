@@ -2,7 +2,7 @@ Welcome to the wiki for the BUT *Fundamentals of technical writing* course!
 
 For more information about the course, see the README.
 
-This is a list of the students in the course:
+This is a list of the students in the course: 
 
 * ...
 * [Example student 1](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-1-example)
