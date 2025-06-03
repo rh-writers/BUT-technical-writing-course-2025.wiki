@@ -14,7 +14,7 @@ if (kebabAcquired) {
 
 
 
-### My steam profile
+### Steam profile
 https://steamcommunity.com/id/PvlExe
 
 ### Spotify bangers
