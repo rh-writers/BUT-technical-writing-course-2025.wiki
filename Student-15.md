@@ -1,0 +1,1 @@
+* [example student 15](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Student-15-example)
