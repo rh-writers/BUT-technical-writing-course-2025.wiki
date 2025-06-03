@@ -1,6 +1,6 @@
 ***
 #  Taras Shevchenko
-![image](https://github.com/user-attachments/assets/ef2127ba-990e-4840-9d70-37f53c9f6969)
+![image](https://github.com/user-attachments/assets/0e718123-9a31-4434-8817-63eb23ac95a2)
 
 ## Life:
 * poetic
