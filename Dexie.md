@@ -1,9 +1,9 @@
-## Who?
+## Who
 - Name: Dexterine
 - Age: 25
 - Gender: unknown
 
-# Hobbies?
+# Hobbies
 - Blood expert
 - Bird mom
 - Techno lover
