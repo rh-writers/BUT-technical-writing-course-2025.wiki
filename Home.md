@@ -3,7 +3,7 @@ Welcome to the wiki for the BUT *Fundamentals of technical writing* course!
 For more information about the course, see the README.
 
 This is a list of the students in the course: 
-
+* [DD](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/Dexie)
 * [Karel Pavloň](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/%23Karel-Pavlo%C5%88)
 * [Brutal Jack Zou (Jan Zouhar)](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/About-me...(Brutal-Jack-Zou))
 * [Braňo Šmatlánek](https://github.com/rh-writers/BUT-technical-writing-course-2025/wiki/BigBoyBranko)
