@@ -21,7 +21,7 @@
 - Meowing
 
 **Checkout my favourite food as well:**
-![Beanz recipe](https://github.com/rh-writers/BUT-technical-writing-course-2025/blob/main/exercises/favourite-foods/beanz.md)
+*[Beanz recipe](https://github.com/rh-writers/BUT-technical-writing-course-2025/blob/main/exercises/favourite-foods/beanz.md)
 
 ## Me frfr:
 ![obrázek_2025-06-03_064242494-removebg-preview](https://github.com/user-attachments/assets/9e34d9c1-d06e-4142-98ee-febb079c7496)
